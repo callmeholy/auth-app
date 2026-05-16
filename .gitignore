@@ -5,3 +5,4 @@ instance/
 app.db
 .env
 testfile.py
+.idea/
